@@ -1,0 +1,21 @@
+# Core
+pymupdf>=1.24
+flask>=3.0
+python-dotenv>=1.0
+
+# Provider SDKs (BYOK via .env)
+openai>=1.40
+google-genai>=0.3
+anthropic>=0.34
+
+# Retrieval
+rank-bm25>=0.2.2
+numpy>=1.26
+
+# Showcase retrieval stack (keyword + embeddings + HNSW + Chroma)
+# These are optional at runtime: the app falls back to BM25 + deterministic
+# keywords if a package or model is unavailable.
+keybert>=0.8
+sentence-transformers>=2.7
+chromadb>=0.5
+hnswlib>=0.8

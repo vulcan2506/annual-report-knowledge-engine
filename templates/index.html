@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Annual Report Knowledge Engine</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">AR</div>
+        <div>
+          <h1>Annual Report Knowledge Engine</h1>
+          <p>PyMuPDF extraction · table-aware chunks · cited answers</p>
+        </div>
+      </div>
+      <div class="provider" title="Default comes from .env; API keys stay on the server">
+        <span class="dot"></span>
+        <select id="provider-select" aria-label="LLM provider">
+          {% for p in providers %}
+          <option value="{{ p.id }}" {% if not p.configured %}disabled{% endif %} {% if p.id == default_provider %}selected{% endif %}>{{ p.label }} &middot; {{ p.model }}{% if not p.configured %} (no key){% endif %}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>Upload report</h2>
+          <label id="dropzone" class="dropzone" for="file">
+            <input id="file" type="file" accept="application/pdf" hidden />
+            <span class="dz-icon">↑</span>
+            <strong>Drop a PDF or click to browse</strong>
+            <small>Raw PDF stays local. Only extracted chunks reach the LLM.</small>
+          </label>
+          <div id="upload-status" class="upload-status hidden"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Documents</h2>
+            <button id="refresh" class="ghost" type="button">Refresh</button>
+          </div>
+          <ul id="docs" class="docs">
+            <li class="empty">No documents yet.</li>
+          </ul>
+        </section>
+
+        <section class="panel showcase">
+          <div class="panel-head">
+            <h2>Retrieval stack</h2>
+            <span class="mini-tag">showcase</span>
+          </div>
+          <div id="stack" class="stack" aria-live="polite">
+            <p class="empty">Select a ready document.</p>
+          </div>
+        </section>
+
+        <section class="panel hint">
+          <h2>Try asking</h2>
+          <ul class="suggestions">
+            <li>What was revenue from operations in FY2024?</li>
+            <li>What is the profit for the year?</li>
+            <li>Compare total income across the two years shown.</li>
+            <li>What was the dividend per share?</li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="chat panel">
+        <div id="thread" class="thread">
+          <div class="welcome">
+            <h2>Ask the document, not the internet.</h2>
+            <p>
+              Answers are grounded in retrieved passages and financial tables.
+              Every response must cite the exact page and a verbatim excerpt, or it
+              refuses with the required fallback line.
+            </p>
+            <div class="contract">
+              <code>Information not found in the provided document</code>
+            </div>
+          </div>
+        </div>
+
+        <form id="ask-form" class="askbar">
+          <input id="question" type="text" autocomplete="off"
+                 placeholder="Ask about revenue, profit, assets, dividends…" />
+          <button id="send" type="submit">Ask</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const state = { docId: null, docs: [], provider: "{{ default_provider }}", polling: null };
+
+    const $ = (id) => document.getElementById(id);
+    const escapeHtml = (s) => (s ?? "").replace(/[&<>"']/g, (c) => (
+      { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+    ));
+
+    async function api(url, options) {
+      const res = await fetch(url, options);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || res.statusText);
+      return data;
+    }
+
+    function statusBadge(status) {
+      const map = {
+        queued: ["Queued", "pending"],
+        extracting: ["Extracting", "working"],
+        indexing: ["Building retrieval index", "working"],
+        ready: ["Ready", "ready"],
+        error: ["Error", "error"],
+      };
+      const [label, cls] = map[status] || [status, "pending"];
+      return `<span class="badge ${cls}">${label}</span>`;
+    }
+
+    function renderDocs() {
+      const list = $("docs");
+      if (!state.docs.length) {
+        list.innerHTML = `<li class="empty">No documents yet.</li>`;
+        return;
+      }
+      list.innerHTML = state.docs.map((doc) => `
+        <li class="doc ${doc.doc_id === state.docId ? "active" : ""}" data-id="${doc.doc_id}">
+          <div class="doc-main">
+            <strong title="${escapeHtml(doc.name)}">${escapeHtml(doc.name)}</strong>
+            <small>${doc.pages || 0} pages · ${doc.chunks || 0} chunks · ${doc.tables || 0} tables</small>
+            ${doc.error ? `<small class="err">${escapeHtml(doc.error)}</small>` : ""}
+          </div>
+          ${statusBadge(doc.status)}
+          <button class="del" data-del="${doc.doc_id}" title="Delete">×</button>
+        </li>
+      `).join("");
+
+      list.querySelectorAll(".doc").forEach((el) => {
+        el.addEventListener("click", (ev) => {
+          if (ev.target.closest("[data-del]")) return;
+          selectDoc(el.dataset.id);
+        });
+      });
+      list.querySelectorAll("[data-del]").forEach((btn) => {
+        btn.addEventListener("click", async (ev) => {
+          ev.stopPropagation();
+          if (!confirm("Delete this document and its index?")) return;
+          await api(`/api/docs/${btn.dataset.del}`, { method: "DELETE" });
+          if (state.docId === btn.dataset.del) state.docId = null;
+          await loadDocs();
+        });
+      });
+    }
+
+    function selectDoc(id) {
+      state.docId = id;
+      renderDocs();
+      loadArtifacts(id);
+      $("question").focus();
+    }
+
+    function renderStack(data, doc) {
+      const index = data.index || {};
+      const counts = index.counts || {};
+      const stats = [
+        ["Filtered chunks", counts.chunks ?? doc.chunks ?? 0],
+        ["Topics", counts.topics ?? doc.topics ?? 0],
+        ["Q&A pairs", doc.qna_pairs ?? 0],
+        ["Vector nodes", counts.hnsw_vectors ?? 0],
+      ];
+      const backend = index.backend || doc.index_backend || "BM25 fallback";
+      const indexStatus = (name, status) =>
+        `<span class="stack-badge ${status ? "ok" : "muted"}">${name}: ${status ? "ready" : "fallback"}</span>`;
+
+      $("stack").innerHTML = `
+        <div class="stack-backend">${escapeHtml(backend)}</div>
+        <div class="stack-stats">
+          ${stats.map(([label, value]) => `
+            <div class="stack-stat"><strong>${escapeHtml(String(value))}</strong><small>${escapeHtml(label)}</small></div>
+          `).join("")}
+        </div>
+        <div class="stack-badges">
+          ${indexStatus("HNSW", index.hnsw?.ok)}
+          ${indexStatus("Chroma", index.chroma?.ok)}
+          <span class="stack-badge ok">BM25: ready</span>
+        </div>
+      `;
+    }
+
+    async function loadArtifacts(id) {
+      const stack = $("stack");
+      const doc = state.docs.find((item) => item.doc_id === id);
+      if (!id || !doc) {
+        stack.innerHTML = `<p class="empty">Select a document.</p>`;
+        return;
+      }
+      if (doc.status !== "ready") {
+        stack.innerHTML = `<p class="empty">Indexing pipeline: ${escapeHtml(doc.status)}.</p>`;
+        return;
+      }
+
+      stack.innerHTML = `<p class="empty">Loading retrieval artifacts…</p>`;
+      try {
+        const data = await api(`/api/docs/${encodeURIComponent(id)}/artifacts`);
+        if (state.docId === id) renderStack(data, doc);
+      } catch (err) {
+        if (state.docId !== id) return;
+        const message = err.message === "No artifacts for this document"
+          ? "Stage 1 artifacts are not available for this document."
+          : `Could not load retrieval details: ${err.message}`;
+        stack.innerHTML = `<p class="empty">${escapeHtml(message)}</p>`;
+      }
+    }
+
+    async function loadProviders() {
+      const data = await api("/api/providers");
+      const select = $("provider-select");
+      select.innerHTML = data.providers.map((p) => `
+        <option value="${p.id}" ${p.configured ? "" : "disabled"}>
+          ${escapeHtml(p.label)} · ${escapeHtml(p.model)}${p.configured ? "" : " (no key)"}
+        </option>
+      `).join("");
+
+      const saved = localStorage.getItem("llm_provider");
+      const savedOk = saved && data.providers.some((p) => p.id === saved && p.configured);
+      const fallback = data.providers.find((p) => p.id === data.default && p.configured)
+        || data.providers.find((p) => p.configured)
+        || data.providers[0];
+      const initial = savedOk ? saved : fallback.id;
+      select.value = initial;
+      state.provider = initial;
+
+      select.addEventListener("change", () => {
+        state.provider = select.value;
+        localStorage.setItem("llm_provider", select.value);
+      });
+    }
+
+    async function loadDocs() {
+      const data = await api("/api/docs");
+      state.docs = data.docs;
+      if (!state.docId && state.docs.length) {
+        const ready = state.docs.find((d) => d.status === "ready");
+        state.docId = (ready || state.docs[0]).doc_id;
+      }
+      renderDocs();
+      schedulePolling();
+      if (state.docId) loadArtifacts(state.docId);
+    }
+
+    function schedulePolling() {
+      const busy = state.docs.some((d) => ["queued", "extracting", "indexing"].includes(d.status));
+      clearTimeout(state.polling);
+      if (busy) state.polling = setTimeout(loadDocs, 1500);
+    }
+
+    async function upload(file) {
+      const box = $("upload-status");
+      box.classList.remove("hidden", "ok", "bad");
+      box.textContent = `Uploading ${file.name}…`;
+      const form = new FormData();
+      form.append("file", file);
+      try {
+        const data = await api("/api/upload", { method: "POST", body: form });
+        state.docId = data.doc.doc_id;
+        box.classList.add("ok");
+        box.textContent = "Uploaded. Indexing in the background…";
+        await loadDocs();
+      } catch (err) {
+        box.classList.add("bad");
+        box.textContent = err.message;
+      }
+    }
+
+    function addMessage(role, html) {
+      const welcome = $("thread").querySelector(".welcome");
+      if (welcome) welcome.remove();
+      const el = document.createElement("div");
+      el.className = `msg ${role}`;
+      el.innerHTML = html;
+      $("thread").appendChild(el);
+      $("thread").scrollTop = $("thread").scrollHeight;
+      return el;
+    }
+
+    function citationHtml(c) {
+      const page = c.page_end && c.page_end !== c.page ? `${c.page}–${c.page_end}` : c.page;
+      const kind = c.type === "table" ? "Financial table" : "Text passage";
+      return `
+        <div class="citation">
+          <div class="cite-head">
+            <span class="cite-tag">${escapeHtml(c.tag)}</span>
+            <span class="cite-page">Page ${page}</span>
+            <span class="cite-kind">${kind}</span>
+          </div>
+          ${c.section ? `<div class="cite-section">${escapeHtml(c.section)}</div>` : ""}
+          <pre>${escapeHtml(c.excerpt)}</pre>
+        </div>`;
+    }
+
+    async function ask(question) {
+      if (!state.docId) {
+        addMessage("system", `<p>Upload a report first.</p>`);
+        return;
+      }
+      const doc = state.docs.find((d) => d.doc_id === state.docId);
+      if (!doc || doc.status !== "ready") {
+        addMessage("system", `<p>This document is still <strong>${escapeHtml(doc?.status || "processing")}</strong>. Try again once it is ready.</p>`);
+        return;
+      }
+
+      addMessage("user", `<p>${escapeHtml(question)}</p>`);
+      const pending = addMessage("assistant", `<p class="thinking"><span></span><span></span><span></span></p>`);
+
+      try {
+        const result = await api("/api/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ doc_id: state.docId, question, provider: state.provider }),
+        });
+        pending.remove();
+
+        if (result.error) {
+          addMessage("assistant error", `<p>${escapeHtml(result.answer || result.error)}</p>`);
+          return;
+        }
+        if (result.refused) {
+          addMessage("assistant refused", `
+            <div class="refusal">${escapeHtml(result.answer)}</div>
+            <p class="meta">No supporting evidence was found, so the engine refused to guess.</p>
+          `);
+          return;
+        }
+        const cites = result.citations.length
+          ? `<div class="cites">${result.citations.map(citationHtml).join("")}</div>`
+          : "";
+        addMessage("assistant", `
+          <div class="answer">${escapeHtml(result.answer).replace(/\n/g, "<br>")}</div>
+          ${cites}
+          <p class="meta">${escapeHtml(result.provider)} · ${escapeHtml(result.model)}</p>
+        `);
+      } catch (err) {
+        pending.remove();
+        addMessage("assistant error", `<p>${escapeHtml(err.message)}</p>`);
+      }
+    }
+
+    $("file").addEventListener("change", (ev) => {
+      if (ev.target.files[0]) upload(ev.target.files[0]);
+      ev.target.value = "";
+    });
+
+    const dz = $("dropzone");
+    ["dragenter", "dragover"].forEach((name) =>
+      dz.addEventListener(name, (ev) => { ev.preventDefault(); dz.classList.add("drag"); }));
+    ["dragleave", "drop"].forEach((name) =>
+      dz.addEventListener(name, (ev) => { ev.preventDefault(); dz.classList.remove("drag"); }));
+    dz.addEventListener("drop", (ev) => {
+      const file = ev.dataTransfer.files[0];
+      if (file) upload(file);
+    });
+
+    $("ask-form").addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const q = $("question").value.trim();
+      if (!q) return;
+      $("question").value = "";
+      ask(q);
+    });
+
+    document.querySelectorAll(".suggestions li").forEach((li) => {
+      li.addEventListener("click", () => {
+        $("question").value = li.textContent;
+        $("question").focus();
+      });
+    });
+
+    $("refresh").addEventListener("click", loadDocs);
+    loadProviders().then(loadDocs).catch((err) => console.error(err));
+  </script>
+</body>
+</html>
