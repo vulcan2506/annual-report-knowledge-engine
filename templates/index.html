@@ -169,7 +169,6 @@
       const stats = [
         ["Filtered chunks", counts.chunks ?? doc.chunks ?? 0],
         ["Topics", counts.topics ?? doc.topics ?? 0],
-        ["Q&A pairs", doc.qna_pairs ?? 0],
         ["Vector nodes", counts.hnsw_vectors ?? 0],
       ];
       const backend = index.backend || doc.index_backend || "BM25 fallback";
