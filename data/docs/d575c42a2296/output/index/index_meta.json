@@ -1,0 +1,33 @@
+{
+  "built_at": "2026-12-09T11:10:06.209350+00:00",
+  "output_dir": "/home/vulcan/Documents/Projects/Annual-Report-Knowledge-Engine/data/docs/d575c42a2296/output",
+  "index_dir": "/home/vulcan/Documents/Projects/Annual-Report-Knowledge-Engine/data/docs/d575c42a2296/output/index",
+  "backend": "hnsw+chroma+bm25",
+  "hnsw": {
+    "ok": true,
+    "vectors": 3876,
+    "dimension": 384,
+    "model": "paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "chroma": {
+    "ok": true,
+    "path": "/home/vulcan/Documents/Projects/Annual-Report-Knowledge-Engine/data/docs/d575c42a2296/output/index/chroma_db",
+    "collections": {
+      "corpus": 1482,
+      "intelligence": 859,
+      "overlap": 1060,
+      "delta": 0
+    }
+  },
+  "counts": {
+    "chunks": 1482,
+    "topics": 859,
+    "parents": 6,
+    "sub_categories": 22,
+    "hnsw_vectors": 3876,
+    "topic_nodes": 859,
+    "qna_nodes": 60,
+    "description_nodes": 1475,
+    "chunk_nodes": 1482
+  }
+}

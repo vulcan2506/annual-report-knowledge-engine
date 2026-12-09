@@ -1,0 +1,4299 @@
+{
+  "clusters": [
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated a. Revenue recognition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated and Scope 2 GHG emissions / Revenue from operations adjusted for PPP)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated b. Income taxes",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Board service and governance Sales and marketing",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated consumed / Revenue from operations adjusted for PPP) (2) 0.00001224 0.00001134",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated consumption / Revenue from operations adjusted for PPP) 0.00003297 0.00003436",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated equity Reserves and surplus Other comprehensive income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated generated / Revenue from operations adjusted for PPP) 0.0000007228 0.0000003181",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Income tax expense 9,740 9,214",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Investments carried at fair value through other comprehensive income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Net current income tax asset / (liability) at the beginning 3,075 3,545",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Net current income tax asset / (liability) at the end 5,857 3,075",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Provision for post-sales client support and other provisions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Revenue distribution by business segments (in %)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Revenue from operations for the year ended March 31, 2024 and March 31, 2023 is as follows",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Segmental operating income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Segmental revenues",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Total comprehensive income for the year 26,768 24,622",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Total deferred income tax assets / (liabilities) 25 (1,350) \u2013 \u2013 (8) (7) (1,340)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Total revenue from operations 153,670 146,767",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Currys: Driving step-change evolution of sales ROI",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "LG Electronics: Gaining from automated consumer insights for increasing digital sales",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone a. Revenue recognition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone b. Income taxes",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Cost of sales",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Dividend income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone income for the",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Income tax assets / liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Income tax expense 8,719 8,375",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Interest income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Investments carried at fair value through other comprehensive income",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Net current income tax assets / (liabilities) at the beginning 3,082 3,406",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Net current income tax assets / (liabilities) at the end 5,950 3,082",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Other income and finance cost",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Revenue",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Revenue from operations for the year ended March 31, 2024 and March 31, 2023 is as follows",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Total comprehensive income for the year 27,521 23,000",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated absorption, foreign exchange earnings and outgo",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Adjustments to reconcile net profit to net cash provided by operating activities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Basic earnings per share",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Dividend",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Dividend remitted to IEPF during the last three years",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Foreign exchange earnings and outgo",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Investments carried at fair value through profit or loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Item no. 2 \u2013 Declaration of dividend",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated marginalised groups",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Net Profit 26,248",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Segmental operating margin (%)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated The process to vote electronically on NSDL e-voting system consists of two steps",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Unclaimed dividend",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Adjustments to reconcile net profit to net cash provided by operating activities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Dividend",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Investments carried at fair value through profit or loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Reconciliation of basic and diluted shares used in computing earnings per equity share",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Segmental profitability",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Cost records and cost audit",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Employee benefit costs include",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Expenses",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Investments carried at amortized cost",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Net provident fund cost 904 830",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Expenses",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone General and administration expenses",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Included under other expenses. Refer to Note 2.20 .",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Investment carried at cost",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Investments carried at amortized cost",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Net providend fund cost 904 830",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Selling and marketing expenses",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Segment As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Consolidated Segment reporting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Segment As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Business Performance",
+      "topic": "Standalone Segment reporting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Approaching value creation 37 Our business context 39 Strategy 40 Value creation model",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Business highlights",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Additional information \u2013 Global CSR activities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Brief outline on CSR Policy of the Company",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Business description",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Business Responsibility and Sustainability Report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Business Responsibility and Sustainability Report (BRSR)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Certificate of non-disqualification of directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Corporate",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Corporate social responsibility (CSR)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated CSR activities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated CSR projects",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated CSR report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Declaration by Independent Directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Delivering value through business strategy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Directors\u2019 responsibility statement",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Familiarization program for independent directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Financial Diversity Global business",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Independent directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Independent directors\u2019 compensation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Indicate whether holding/ subsidiary/",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Lead Independent Director",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Lead Independent Director Salil Parekh",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated List of key management personnel",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Managements\u2019 Responsibility",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Management\u2019s discussion and analysis",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Management\u2019s Responsibility for Internal Financial Controls",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Name of subsidiaries Country Holdings as at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Name of the director No. of training hours attended",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Our CSR philosophy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Policy and management processes",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Policy on directors\u2019 appointment and remuneration",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated PRINCIPLE 8: Businesses should promote inclusive growth and equitable development",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Reviewed the significant transactions of the subsidiaries P",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Salil Parekh Chief Executive Officer and Managing Director",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Selection and appointment of new directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Sl. No. Overview of CSR project under assessment Project location Implementation mechanism",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Subsidiaries",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated subsidiary Country Financial",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Theme 4: Sustainability",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Transaction with key management personnel",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Waste management",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated \u2022 Recognized as a leader in Avasant\u2019s Tech-enabled Sustainability Services 2023\u20132024 RadarView\u2122",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Gen AI: Ushering in the next era of business",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Annexure 8 \u2013 Corporate policies",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Corporate Social Responsibility (CSR)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone List of key management personnel",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Management\u2019s Responsibility for Internal Financial Controls",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Name of subsidiaries Country Holdings as at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Salil Parekh Chief Executive Officer and Managing Director",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Transactions with key management personnel",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "3,17,240 Employees",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated % of employees covered",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated % of women employees",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated a. Employees and workers (including differently-abled)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated b. Differently-abled employees and workers (3)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Employee benefits",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Employee Stock Option Plan (ESOP)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Employee stock options / Restricted Stock Units (RSUs)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Employees",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated Human resources management",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated total employees",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Consolidated workers covered (B) % (B / A)* Total (C) No. of employees /",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Employee benefits",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Corporate Overview",
+      "topic": "Standalone Employee Stock Option Plan (ESOP)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated assets Total",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated c. Business combinations and intangible assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Changes in assets and liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Class of investment Method Fair value as at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Current assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Details of investments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Fair value of plan assets at the beginning 1,755 1,711 870 846",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Fair value of plan assets at the end 11,812 10,184",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Intangible assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Level 1 \u2013 Quoted prices (unadjusted) in active markets for identical assets or liabilities.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Non-current assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Other assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total investment in equity instruments 115 3",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total investment in preference securities 91 193",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total non-current other assets 2,121 2,318",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total other assets 14,929 16,794",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total other financial assets 15,190 14,402",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total trade receivables 30,193 25,424",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Trade receivable considered good \u2013 Unsecured 30,193 25,424",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Trade receivables and contract balances",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone A. Investments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Aggregate amount of impairment in value of investments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone B. Trade receivables",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Changes in assets and liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Class of investment Method Fair value as at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Current assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Deferred tax assets / liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Details of investments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone E. Other financial assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Goodwill and other intangible assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Investments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Level 1 \u2013 Quoted prices (unadjusted) in active markets for identical assets or liabilities.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Non-current assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Other financial assets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Total non-current other assets 1,669 1,788",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Total other financial assets 11,885 10,429",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Trade receivables and contract balances",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Changes in equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Contingent liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Current liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Derivative financial liability",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Diversity, Equity and Inclusion",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Equity share capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Non-current liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Other equity Total equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Other financial liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Represents liability related to options issued by the Group over the non",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Return on equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total current other liabilities 10,539 10,830",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total equity attributable to equity holders of the Company 88,116 75,407",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total trade payables 3,956 3,865",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Changes in equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Current liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Equity share capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Equity-settled RSUs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Financial liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone liability",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Non-current liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Other equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Other equity Total equity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Other financial liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Other liabilities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Total current other financial liabilities 11,808 12,697",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Total non-current other financial liabilities 1,941 1,317",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Trade payables",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Cash and cash equivalents",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Net cash generated by operating activities 25,210 22,467",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Net cash used in financing activities (17,504) (26,695)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Net cash used in investing activities (5,009) (1,209)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Consolidated Total cash and cash equivalents 14,786 12,173",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Cash and cash equivalents",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Cash-settled RSUs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Net cash (used in) / generated from investing activities (3,261) 821",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Net cash generated by operating activities 20,787 19,169",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Net cash used in financing activities (15,825) (25,857)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Position",
+      "topic": "Standalone Total cash and cash equivalents 8,191 6,534",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Statement of Profit and Loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Statement of Profit and Loss (contd.)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Function-wise classification of Consolidated Statement of Profit and Loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Income tax expense in the Consolidated Statement of Profit and Loss comprises",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Function-wise classification of Statement of Profit and Loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Income tax expense in the Statement of Profit and Loss comprises",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Repairs and maintenance costs are recognized in the Statement of Profit and Loss when incurred.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Statement of Profit and Loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Statement of Profit and Loss (contd.)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Basis of preparation of financial statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Item no. 1 \u2013 Adoption of financial statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Financial statements 204 Standalone 287 Consolidated",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Meaning of Internal Financial Controls with reference to Consolidated Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Meaning of Internal Financial Controls with reference to Standalone Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Basis of preparation of financial statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Auditor\u2019s Responsibilities for the Audit of the Consolidated Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Auditor\u2019s Responsibilities for the Audit of the Standalone Financial Statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Information Other than the Financial Statements and Auditor\u2019s Report Thereon",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Information Other than the Financial Statements and Auditor\u2019s Report Thereon",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Events occurring after Balance Sheet date",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Standalone Trade receivables and unbilled revenues are presented net of impairment in the Balance Sheet.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Consolidated Statement of Cash Flows (contd.)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Financial Statements",
+      "topic": "Notes to the Consolidated financial statements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Board (1) Committee (2)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated 8-layer governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Annexures to the Board\u2019s Report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Availability of information to Board members",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board as a trustee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board attendance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board composition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board diversity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board policies",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated board, website, others (please specify)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated board, website, others (Pls specify)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Board\u2019s report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated CERTIFICATE ON CORPORATE GOVERNANCE",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated committee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Committee Charter",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Committee governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Committee Policy and Charter",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Corporate governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Corporate governance report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated CSR Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Effective corporate governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Environmental, Social and Governance (ESG)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated ESG Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated for and on behalf of the Board of Directors of Infosys Limited",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Governance of Board committees",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Governance, leadership and oversight",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Infosys corporate governance framework",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Key highlights of the activities of the Committee during the year Frequency",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Key recommendations of the Committee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Nomination and Remuneration Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Number of meetings of CSR Committee attended during the year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Objectives and responsibilities of the Committee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Our corporate governance philosophy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Process adopted by the Committee to fulfill its objectives",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Purpose of the Committee Committee governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Reviewed the Nomination and Remuneration Committee Charter A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Role of the Board of Directors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Scheduling and selection of agenda items for Board meetings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Springboard",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Stakeholders Relationship Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Training of Board members",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Directorship / Committee details",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Commodity price risk or foreign exchange risk and hedging activities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Credit risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Cybersecurity risk management",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Cybersecurity Risk Sub-committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Deepak Bhalla EVP \u2013 Chief Risk Officer",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Financial risk factors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Integrated Enterprise Risk Management Framework",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Intelligent risk analytics",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Key / Emerging risks Impact on Company Mitigation / Opportunity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Legal compliance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Liquidity risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Market risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Rationale for identifying the risk /",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Reviewed the risks to the achievement of ESG goals A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Risk culture",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Risk Management Committee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Risk Management Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Risk management Cybersecurity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Risk management report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated V. Outlook, risks and concerns",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Credit risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Financial risk factors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Liquidity risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Market risk",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Annexure \u201cA\u201d To The Independent Auditor\u2019s Report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Audit Committee Charter",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Audit Committee meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Audit reports",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Auditors\u2019 certificate on corporate governance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Auditor\u2019s Response",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Auditor\u2019s Responsibility",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Details of total fees paid to statutory auditors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated during the audit period)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Key Audit Matters",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Reporting of frauds by auditors",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Secretarial auditor",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated the audit period) and",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated the Company during the audit period)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "or adverse remark. The Secretarial Auditors\u2019 Report is enclosed with",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Annexure \u2018B\u2019 to the Independent Auditor\u2019s Report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Annexure \u201cA\u201d to the Independent Auditor\u2019s Report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Auditor's remuneration",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Auditor\u2019s Response",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Auditor\u2019s Responsibility",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone Key Audit Matters",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone xviii. There has been no resignation of the statutory auditors of the Company during the year.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated List of other related party",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Materially significant related party transactions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Consolidated Related party transactions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Governance & Risk",
+      "topic": "Standalone List of other related party",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "1,882 Active clients",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "About Infosys",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "About this report",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Activity in foreign currency \u2013 standalone",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Areas of expertise",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "BSE LIMITED NATIONAL STOCK EXCHANGE OF INDIA LIMITED NEW YORK STOCK EXCHANGE",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated % (B / A)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated % (D / C)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated % (F / A)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated % (F / D)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (1) Climate change and best practices in data capture, monitoring,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (1) Excludes surplus relating to fiscal 2024.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (AIIMS)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (in ` crore)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (Indicate positive or negative",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (State / National)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated (Yes/No)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated * Material data breaches considered Leadership indicators",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated 35.3% growth Y-o-Y",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ` 50,638 cr Robust working capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated A) Number (C) % (C /",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated a. Non-derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated A.G.S. Manikantha",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated A.G.S. Manikantha Company Secretary",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Accessibility Living Labs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Accounting policy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Acknowledgments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Acquisitions during the year ended March 31, 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ADS premium compared to price quoted on NSE",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Advocacy for climate action",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Agreements binding listed entities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated AIOps-powered digital operations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated along-with summary) Outcome of the initiative",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Amount Date of transfer",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated and fixtures",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated and Services",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated and surplus)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Annexure 2 \u2013 Particulars of contracts / arrangements made with related parties",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Annexure A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Annual return",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Aruna C. Newton",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated As at March 31, As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ASHI",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated authority (Y / N / NA)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated awareness programs (2)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated b. Derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated B.V. (5)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Balance as at",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Balance as at March",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Balance at the beginning 8,299 5,474",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Balance at the end 8,359 8,299",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Balance at the end of the year 6 (5)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated BASE life science A/S (13)(24) Denmark 100 100",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated BASE life science S.L. (25)(26) Spain 100 100",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Basis for Opinion",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Basis of consolidation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Benefit obligations at the beginning 10,527 9,304",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Benefit obligations at the end 11,879 10,527",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Bobby Parikh",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Bobby Parikh Chairperson and Financial expert",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Bonus issues and stock split",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Branding",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated by Ethisphere for the fourth consecutive year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated C E R T I F I C A T E",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Capital Allocation Policy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated capital Reserves",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Carbon offsets",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Case Details Name of the regulatory/ enforcement agencies/ judicial institutions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Category Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Center for Emerging Technology Solutions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Central Depository Services (India) Limited",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated CEO & MD",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated CEO and CFO certification",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Chairman",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Channels of communication (Email, SMS, newspaper,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Chitra Nayak Chairperson",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Client base",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Client satisfaction",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Clients 2024 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated close of the",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Cloud Cloud",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Code of conduct",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Commitments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Company overview",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Complaints pertaining to sexual harassment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Contact name: Shobha Anand Deputy Vice President",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated covered by the awareness programs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Credit ratings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated CRISIL",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Cybersecurity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated d. Property, plant and equipment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated D. Sundaram",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated D. Sundaram Chairperson",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Data center efficiency",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated decrease",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Derecognition of financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Description of reserves",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated designated upon initial recognition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated designation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Designed by Communication Design Group, Infosys Limited.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Details of contracts or arrangements or transactions not at arm\u2019s length basis",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Details of material contracts or arrangement or transactions at arm\u2019s length basis",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Details of special resolution proposed to be transacted through postal ballot",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Deutsche Bank AG",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Digital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Digital accelerators",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Digital skilling 11.75 mn",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Digital transformation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Disclosure question P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Distribution of shareholding as on March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated during such engagement",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated e. Impairment of goodwill",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Education, training and assessment (ETA)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Emphasis of Matter",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated end of year Remarks Filed during",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ended",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Energize the core",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Energy-efficient IT infrastructure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ESG",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ESI (1)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Essential indicators",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Establishment of vigil / whistleblower mechanism",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Estimated remaining useful life (in years) 1-10 1-5 \u2013 1-6 1-4",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Estimated remaining useful life (in years) 1-11 1-6 \u2013 1-7 1-5",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Exchange",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Executive leadership compensation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Executive summary and web link(s) of Impact Assessment reports",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated exercise price (\u20b9)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Expand localization",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Extending the initiative to contract staff",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated External award name Theme Award sponsor (Company)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fair value of financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fairness and excellence",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Filed during the year Pending resolution at",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Financial calendar",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated fiscal 2023 (1)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated fiscal 2024 (In \u20b9) (1) No. of RSUs granted",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fiscal 2024 Fiscal 2023*",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fiscal 2024 Remarks Fiscal 2023 Remarks",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fiscal Volume (BSE) Volume (NSE) Volume (BSE +NSE)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Fixed deposits",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated flow",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Focus area Amount in USD Teacher training 2,086,685",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Foreign currency \u2013 Accounting policy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Form No. MR-3",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Forward contracts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Frequency (Annually / Half-yearly / Quarterly /",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated General body meetings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated General guidelines for shareholders",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated General guidelines for VC participation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Govind Iyer Chairperson",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Gratuity and pension",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Green IT",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Gross carrying value as at April 1, 2022 2,080 915 1 299 686 3,981",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Gross carrying value as at April 1, 2023 2,507 1,031 1 346 774 4,659",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Gross Tax Net Gross Tax Net",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Growth in % in 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Has an",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated HEAR",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated held",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated High-performance green buildings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Highlights of fiscal 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated holding securities in demat mode and shareholders holding securities in physical mode",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Horizons for",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated How to cast your vote electronically on NSDL e-voting system?",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Human Capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Human rights",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated ICICI Bank Limited",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated III Operations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Impairment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated implications)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated in fiscal",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated in fiscal 2024 (2) Previous employment and",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated in suitable employment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated In the period of five years immediately preceding March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated including key topics and concerns raised",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Indicate whether review was undertaken by",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Inductions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Industries",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Information at a glance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Center for Emerging Technology Solutions (iCETS)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Foundation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Foundation USA",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Innovation Network (IIN)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys internship program",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Knowledge Institute",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys Leadership Institute",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated INFOSYS LIMITED",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infosys\u2019 climate commitments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Infrastructure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated initiatives of the listed entity? (Yes/No) (2)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Innovative climate measures",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Instructions for participation through VC",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Integrity and transparency & Relationship with stakeholders",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Intellectual Capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Intellectual Property (IP), patents and trademarks",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated interest",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Internal financial control and its adequacy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Investor awareness",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Investor conferences / events held in fiscal 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Investor Education and Protection Fund (IEPF)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Investor grievances and investor contacts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Jayesh Sanghrajka Chief Financial Officer DIN: 01876159",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated joining Location Remuneration in",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated judicial institutions Amount (In INR) Brief of the case",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated judicial institutions Brief of the case Has an appeal been preferred? (Yes/No)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Kai Hididu Nadesennanu \u2013 a digital education program to ensure improve learning outcomes",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Key financial ratios",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Key products and platforms",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Key trends",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated KFin Technologies Limited",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Land Buildings Vehicles Computers",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Leadership indicators",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Leadership Information Technology Mergers and Acquisitions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Leases",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Legal proceedings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Less than 1 year 1-2 years 2-3 years More than 3 years",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Less than 1 year 1-2 years 2-3 years More than 3 years Total",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Letter to the Shareholder",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Level 1 Level 2 Level 3",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Liquidity",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Listing on stock exchanges",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Living Labs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Localization",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Location Fiscal 2024* Fiscal 2023*",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Locations Number",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Login type Helpdesk details",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Logistics and Google Cloud Specialization Partner of the Year for Application Development",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Makarand M. Joshi",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Male Female",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Male Female Total Male Female Total Male Female Total",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Managing financial capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated March 31, 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated MarketScape for",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Material topics",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated McCamish cybersecurity incident",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Mergers and acquisitions (M&A)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Methodology",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Michael Gibbs Chairperson",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Michael Gibbs Chairperson and Cybersecurity expert",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Monitored and reviewed the Company\u2019s performance in dealing with stakeholder grievances A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Month",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Month High (\u20b9) Low (\u20b9) Volume (A) High (\u20b9) Low (\u20b9) Volume (B) (A+B)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated months",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Name of the Company CIN Relationship",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Name of the Listed Entity Infosys Limited",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Name Registered address",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Nandan M. Nilekani Chairman",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated NBD awarded \u2018Best Digital Transformation Implementation\u2019 at the MEA Finance Leaders Awards 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated New York Stock Exchange",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated NIFTY 50",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Nitin Paranjpe (4) NA NA NA NA NA NA 1 1 100",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated No State Aspirational district * Amount spent",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated No. Name of the",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Non-executive and non-independent chairman\u2019s compensation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Note: * Includes surplus of ` 3.04 crore generated and spent during the year.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Notes",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Notes on grants to KMP",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Notice of the 43 rd Annual General Meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Number Median remuneration / salary / wages of",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Number of shares % held Number of shares % held",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Number Reasons for recall",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated of INFOSYS LIMITED",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated of year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Opinion",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Option contracts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated options",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Other disclosures and affirmations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Other KMP",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Our solutions are classified as digital and core.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Outstanding ADSs / GDRs / Warrants or any Convertible Instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Outstanding unclaimed shares",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Overview",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Pallavi Mhatre Senior Manager",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Fiscal 2024 (in GJ) Fiscal 2023 (in GJ)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Fiscal 2024 (in kl) Fiscal 2023 (in kl)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Metrics Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Please specify unit Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Parameter Unit Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Performance highlights",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated PGIMER",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Policy Implementation \u2013 authority Oversight \u2013 authority Composition of highest authority",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Positive : Minimize cybersecurity and",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Pound Sterling",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated preferred? (Yes/",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Prevention of insider trading",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated PRINCIPLE 2",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Product innovation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated program",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Promoter name No. of shares % of total shares % change during the year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Promoters Group",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Proposed acquisitions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Provident fund",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Public cloud adoption",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated public domain (Yes / No) Relevant web-link",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Purpose and scope of engagement",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Quality",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated rate/",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Rating agency Rating Outlook",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Ratios where there has been a significant change from fiscal 2023 to fiscal 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated rd Annual General Meeting",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Received during",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Recruitment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Registered office and global locations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Remaining performance obligation disclosure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Remarks",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Renewable energy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Report on Other Legal and Regulatory Requirements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Research and Development expenditure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Resignations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated resolution at end",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Resolution hubs",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Resolution passed Voting results Approval date Scrutinizer",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Resource conservation initiatives Resource conservation initiatives",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated respective",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated responsible for oversight",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Responsible leadership",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Retirements and resignations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Reviewed the ESG Operations Council and its working Q",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated RSD =",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated RSU",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated S.No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated S.R.L. (2)(8)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Safe Harbor",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Safety incident / number Category Fiscal 2024 (1) Fiscal 2023 (1)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated salary / wages of respective category ( ` crore)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Salient features",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Sd/- Nandan M. Nilekani Chairman",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Secretarial standards",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Section A: General Disclosure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Section C: Principle [P] Wise Performance Disclosures- Essential Indicators [E]",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Share",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated share ( ` ) (1)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Share transfer system",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Shareholders holding more than 1% of the shares as on March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated shareholding",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Shares transferred to IEPF",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Significant clients",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Sl. No. Particular Amount (In \u20b9 crore)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Social and Relationship Capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated social impacts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated SP. Z O.O.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated STATUTORY REPORTS",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Stock Incentive Compensation Plan (\u201cthe 2015 Plan\u201d)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Stock market data \u2013 exchanges in India",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Strategy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Subject for review",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Subtotal 100.00 99,492 100.00 29,968 100.00 293 100.00 30,261",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Succession planning",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Summary",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Superannuation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Supplementary information",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Table A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated taxation (1)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated TCFD, UN",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Technology absorption",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Technology and domain platforms",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated the end of year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated The Group as a lessee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated The Group as a lessor",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated the three pillars of",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated the year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Theme 1: Education",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Theme 2: Healthcare",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Theme 3: Women empowerment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Theme 5: Arts & Culture",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated third parties)*",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated together",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total (A) No. and percentage of women",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total 1,53,670 1,46,767",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total 103 248 351",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total 130 127",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total 2,665.07 10,900.39",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total 8,359 8,299",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total capital work-in-progress *",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total forwards and options contracts 28,817 27,641",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total purchase price 981",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Total waste generated (in metric tonnes)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated total workers",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated transactions)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Type of holder Process to be followed",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Type of service Fiscal 2024 Fiscal 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Type of shareholders Login method",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated UN SDG mapping",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Undertook an annual performance evaluation of its own effectiveness A",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Union (B)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Uri Levine (1) NA NA NA NA NA NA 1 1 100",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated USD =",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Use of estimates and judgments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated VI. Internal Financial Control Systems and their adequacy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Water discharge by destination and level of treatment (in kilolitres)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Water stewardship",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Water withdrawal by source (in kilolitres)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated We further report that",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Website links",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated What\u2019s next for the generative AI revolution",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Whistleblower Policy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated workers covered (D) % (D / C)*",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Workers NA NA NA",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Year As at March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Year ended March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Year ended March 31, Year ended March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Your User ID is",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Carbon neutrality",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Energizing local communities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Featured by Constellation Research in",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Green buildings / infra / data center efficiency",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Infosys positioned as a leader in HFS Horizons for",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Infosys positioned as a leader in IDC MarketScape for",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Infosys recognized as ServiceNow Telco Partner of the Year 2023",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Positioned as a leader in HFS Horizons for",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Rated as a leader by Everest Group in",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Recognized as a leader by Avasant in",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Recognized as a leader by ISG Provider Lens\u2122 study in",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Workplace transformation",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated \u2022 Zero waste to landfill",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Danske Bank: Scaling assistive technology organization-wide",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Feedback",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "India, in 1981. Today, we have offices across six continents.",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Information at glance",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Microsoft Corporation: Transforming platform engineering. Transforming operations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Our capitals",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone % change during the",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone a. Non-derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone A.G.S. Manikantha Company Secretary",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone account",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Accounting policy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone and fixtures (2)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Any other transaction",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone As at March 31, As at March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone b. Derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Balance at the end of the year 6 (5)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Balance at the end \u2013 346",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Basis for Opinion",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Benefit obligations at the end 11,879 10,527",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone c. Property, plant and equipment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone capital",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Capital work-in-progress (CWIP)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Carrying value as at March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Carrying value at the beginning 211 211 Carrying value at the end 211 211",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone CEO & MD",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Commitments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Company overview",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Compensated absences",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone decrease",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Derecognition of financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Derivative financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Description of reserves",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone designated upon initial recognition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Estimated remaining useful life (in years)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone exercise price (\u20b9)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Fair value of financial instruments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Financial instruments by category",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Financing transactions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Forward contracts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Future plan of action",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Gain / (Loss)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Gratuity and pensions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Gross carrying value as at April 1, 2022 113 54 26 26 219",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Gross carrying value as at April 1, 2023 113 54 26 26 219",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone I. Industry structure and developments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Impact from As at March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Impairment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone In the period of five years immediately preceding March 31, 2024",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Initial recognition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone IV. Results of our operations",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Land Buildings Computers",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Leases",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Legal proceedings",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Less than 1 year 1-2 years 2-3 years More than 3 years",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Level 1 Level 2 Level 3",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone loss",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Name of the policy Brief description Web link",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Net gain / (Loss) on",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Notes on grants to KMP",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Number of shares % held Number of shares % held",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Number of shares Amount Number of shares Amount",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Opinion",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Option contracts",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Other KMP",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Our competition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Our strategy",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Our strengths",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Overview",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone payment",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Pound Sterling",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone price (\u20b9)",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Products and platforms",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Promoters Group",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Proposed acquisition",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Provident fund",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Provision for tax",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Provisions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Purchase of shared services including facilities and personnel",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Ratios",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Report on Other Legal and Regulatory Requirements",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Research and Development expenditure",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone RSU",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Sale of services",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Securities",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Supplementary information",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone the Company",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone The Company as a lessee",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone The Company as a lessor",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Total (1) 575 460",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Total 130 127",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Total forwards and option contracts 26,739 24,421",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Total provisions 1,464 1,163",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Use of estimates and judgments",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone year",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Year ended March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone Year ended March 31, Year ended March 31,",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone year \u2013 \u2013 \u2013 \u2013 \u2013 27,234 \u2013 \u2013 \u2013 19 11 257 27,521",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Standalone \u20b9 crore",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Wesco International: Making better decisions across functions",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated Reskill our people",
+      "relationship": "member_of"
+    },
+    {
+      "parent_category": "Other Disclosures",
+      "topic": "Consolidated As a percentage to total turnover",
+      "relationship": "member_of"
+    }
+  ]
+}

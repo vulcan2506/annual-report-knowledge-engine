@@ -1,0 +1,21 @@
+{
+  "source_doc": "source.pdf",
+  "pdf": "/home/vulcan/Documents/Projects/Annual-Report-Knowledge-Engine/data/docs/d575c42a2296/source.pdf",
+  "pages": 353,
+  "chunks_total": 2109,
+  "chunks_filtered": 1482,
+  "tables": 422,
+  "topics": 859,
+  "parents": 6,
+  "quality_threshold": 0.7,
+  "qna": {
+    "enabled": true,
+    "provider": null,
+    "model": null,
+    "provider_error": "No Research Maker indexing model is available. Configure MISTRAL_API_KEY, GROQ_API_KEY, or OPENROUTER_API_KEY, or start the local llama.cpp server. OpenAI, Gemini, and Anthropic are intentionally not used during indexing.",
+    "generated": 60,
+    "cached": 0,
+    "chunks_with_qna": 60,
+    "total_pairs": 60
+  }
+}
