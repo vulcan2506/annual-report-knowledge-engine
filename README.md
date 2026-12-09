@@ -57,25 +57,12 @@ To use another provider, set `LLM_PROVIDER` to `openai`, `gemini`, or
 `anthropic` and add its corresponding API key. Keys stay on the server and
 should never be committed.
 
-## Indexing-time Q&A
-
-Indexing can make additional model calls to generate Q&A retrieval hints. This
-uses the provider selected in `.env` and may incur API costs. To skip it, set
-`ENABLE_QNA_GENERATION=0` before starting the web app, or pass `--no-qna` to
-the indexing script.
-
 ## Command line
 
 Index a report:
 
 ```bash
 .venv/bin/python scripts/index_pdf.py /path/to/report.pdf --id my-report
-```
-
-Skip indexing-time Q&A:
-
-```bash
-.venv/bin/python scripts/index_pdf.py /path/to/report.pdf --id my-report --no-qna
 ```
 
 Ask a question about an indexed report:
@@ -96,8 +83,7 @@ key when running the project.
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-The tests cover table extraction, citation handling, provider configuration,
-and indexing-time Q&A behavior.
+The tests cover table extraction, citation handling, and provider configuration.
 
 ## Limitations
 
