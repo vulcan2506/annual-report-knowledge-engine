@@ -75,9 +75,16 @@ Ask a question about an indexed report:
 
 ## Local data
 
-Uploaded PDFs and generated indexes are stored under `data/docs/`. The `.env`
-file and `data/` directory are excluded from Git. Bring your own report and API
-key when running the project.
+The assignment sample report and its chunk exports are included under
+`data/docs/d575c42a2296/`:
+
+- `source.pdf` — the 353-page source report
+- `output/chunks.json` — 2,109 extracted chunks
+- `output/filtered_chunks.json` — 1,482 chunks used for retrieval
+
+The sample is listed in the UI and uses BM25 when no generated vector index is
+present. Other generated indexes and caches, along with `.env`, remain excluded
+from Git.
 
 ## Tests
 

@@ -1,0 +1,16 @@
+{
+  "doc_id": "d575c42a2296",
+  "name": "source.pdf",
+  "status": "ready",
+  "created": "2026-12-09T11:03:58.999862+00:00",
+  "pages": 353,
+  "chunks": 1482,
+  "tables": 422,
+  "topics": 859,
+  "index_backend": "bm25",
+  "index_counts": {
+    "chunks": 1482,
+    "topics": 859
+  },
+  "error": null
+}
