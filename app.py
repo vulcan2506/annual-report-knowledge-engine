@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import json
-import os
 import shutil
+import subprocess
+import sys
 import threading
 import uuid
 from datetime import datetime, timezone
@@ -13,11 +14,9 @@ from pathlib import Path
 from flask import Flask, jsonify, render_template, request
 from werkzeug.utils import secure_filename
 
-from config import DATA_DIR, LLM_PROVIDER
+from config import BASE_DIR, DATA_DIR, LLM_PROVIDER
 from core.engine import AnswerEngine
 from providers import PROVIDER_IDS, get_provider, provider_catalog
-from retrieval_layer.build_index import build as build_retrieval_index
-from stage1.main import process_pdf
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 80 * 1024 * 1024
@@ -59,6 +58,22 @@ def _doc_output(doc_id: str) -> Path:
     return _doc_dir(doc_id) / "output"
 
 
+def _run_pipeline_script(script: str, *args: str) -> None:
+    result = subprocess.run(
+        [sys.executable, str(BASE_DIR / script), *args],
+        cwd=BASE_DIR,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode:
+        detail = result.stderr.strip() or result.stdout.strip()
+        raise RuntimeError(
+            f"{script} failed with exit code {result.returncode}"
+            + (f":\n{detail[-4000:]}" if detail else "")
+        )
+
+
 def _index_document(doc_id: str, pdf_path: Path) -> None:
     try:
         meta = _read_meta(doc_id)
@@ -66,27 +81,25 @@ def _index_document(doc_id: str, pdf_path: Path) -> None:
         _write_meta(doc_id, meta)
 
         output_dir = _doc_output(doc_id)
-        qna_enabled = os.getenv("ENABLE_QNA_GENERATION", "1").lower() not in (
-            "0",
-            "false",
-            "no",
+        _run_pipeline_script(
+            "main.py",
+            str(pdf_path),
+            str(output_dir),
+            meta.get("name") or pdf_path.name,
         )
-        raw_qna_limit = os.getenv("QNA_MAX_CHUNKS", "").strip()
-        qna_limit = int(raw_qna_limit) if raw_qna_limit else None
-
-        summary = process_pdf(
-            pdf_path,
-            output_dir,
-            source_doc=meta.get("name") or pdf_path.name,
-            use_keybert=True,
-            enable_qna=qna_enabled,
-            qna_max_chunks=qna_limit,
-        )
+        summary_path = output_dir / "profile.json"
+        if not summary_path.is_file():
+            raise RuntimeError("main.py completed without writing profile.json")
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
 
         meta.update(status="indexing", pages=summary["pages"])
         _write_meta(doc_id, meta)
 
-        index_meta = build_retrieval_index(output_dir)
+        _run_pipeline_script("run_tail.py", str(output_dir))
+        index_meta_path = output_dir / "index" / "index_meta.json"
+        if not index_meta_path.is_file():
+            raise RuntimeError("run_tail.py completed without writing index_meta.json")
+        index_meta = json.loads(index_meta_path.read_text(encoding="utf-8"))
 
         meta.update(
             status="ready",

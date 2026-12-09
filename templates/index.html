@@ -36,6 +36,7 @@
             <strong>Drop a PDF or click to browse</strong>
             <small>Raw PDF stays local. Only extracted chunks reach the LLM.</small>
           </label>
+          <button id="process-pdf" class="process-button" type="button" disabled>Process PDF</button>
           <div id="upload-status" class="upload-status hidden"></div>
         </section>
 
@@ -257,21 +258,37 @@
       if (busy) state.polling = setTimeout(loadDocs, 1500);
     }
 
-    async function upload(file) {
+    let selectedPdf = null;
+
+    function selectPdf(file) {
+      if (!file) return;
+      selectedPdf = file;
+      const box = $("upload-status");
+      box.classList.remove("hidden", "ok", "bad");
+      box.textContent = `Selected ${file.name}. Click Process PDF to start.`;
+      $("process-pdf").disabled = false;
+    }
+
+    async function processPdf() {
+      if (!selectedPdf) return;
+      const file = selectedPdf;
       const box = $("upload-status");
       box.classList.remove("hidden", "ok", "bad");
       box.textContent = `Uploading ${file.name}…`;
+      $("process-pdf").disabled = true;
       const form = new FormData();
       form.append("file", file);
       try {
         const data = await api("/api/upload", { method: "POST", body: form });
+        selectedPdf = null;
         state.docId = data.doc.doc_id;
         box.classList.add("ok");
-        box.textContent = "Uploaded. Indexing in the background…";
+        box.textContent = "Processing started. Follow its status in Documents.";
         await loadDocs();
       } catch (err) {
         box.classList.add("bad");
         box.textContent = err.message;
+        $("process-pdf").disabled = false;
       }
     }
 
@@ -349,9 +366,10 @@
     }
 
     $("file").addEventListener("change", (ev) => {
-      if (ev.target.files[0]) upload(ev.target.files[0]);
+      if (ev.target.files[0]) selectPdf(ev.target.files[0]);
       ev.target.value = "";
     });
+    $("process-pdf").addEventListener("click", processPdf);
 
     const dz = $("dropzone");
     ["dragenter", "dragover"].forEach((name) =>
@@ -360,7 +378,7 @@
       dz.addEventListener(name, (ev) => { ev.preventDefault(); dz.classList.remove("drag"); }));
     dz.addEventListener("drop", (ev) => {
       const file = ev.dataTransfer.files[0];
-      if (file) upload(file);
+      if (file) selectPdf(file);
     });
 
     $("ask-form").addEventListener("submit", (ev) => {

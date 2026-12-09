@@ -51,7 +51,9 @@ GEMINI_API_KEY=your-key
 ```
 
 Open [http://127.0.0.1:5000](http://127.0.0.1:5000), upload a report, and ask a
-question. The UI lets you choose among providers with configured API keys.
+question. Select a PDF and click **Process PDF** to start indexing. The app
+runs `main.py` followed by `run_tail.py` for that report. The UI lets you choose
+among providers with configured API keys.
 
 To use another provider, set `LLM_PROVIDER` to `openai`, `gemini`, or
 `anthropic` and add its corresponding API key. Keys stay on the server and
